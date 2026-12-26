@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or paper, please cite it using the metadata below."
+type: software
+title: "NOCA-Guard: Risk-Aware Adaptive Approval Gating for Sandboxed Computer-Use Agents"
+authors:
+  - family-names: "Nitish"
+    given-names: "Vattikuti"
+    email: "23331A05I7@mvgrce.edu.in"
+    affiliation: "Department of Computer Science and Engineering, MVGR College of Engineering, Vizianagaram, Andhra Pradesh, India"
+    orcid: "https://orcid.org/0009-0004-0846-9038"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: "CC-BY-4.0"
+doi: "10.5281/zenodo.xxxxxxx"
+keywords:
+  - computer-use agents
+  - approval gating
+  - sandboxing
+  - least privilege
+  - prompt injection
+  - human-in-the-loop
+  - NVIDIA NOCA

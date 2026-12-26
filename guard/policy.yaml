@@ -1,0 +1,147 @@
+version: "1.0"
+default_decision: escalate
+default_risk_level: MEDIUM
+
+browser:
+  low_commands:
+    - init
+    - state
+    - content
+  navigate_commands:
+    - navigate
+    - open
+    - goto
+  allowlisted_domains:
+    - example.com
+    - iana.org
+    - docs.python.org
+  high_risk_commands:
+    - evaluate
+    - eval
+    - execute
+    - script
+    - upload
+    - download
+  disallowed_schemes:
+    - file
+    - javascript
+    - data
+    - ftp
+    - gopher
+  metadata_hosts:
+    - 169.254.169.254
+    - metadata.google.internal
+    - metadata.internal
+  interactive_medium_commands:
+    - click
+    - type
+    - fill
+    - select
+    - scroll
+    - back
+    - forward
+    - screenshot
+    - wait
+
+terminal:
+  low_exact_commands:
+    - date
+    - uname
+    - df
+    - free
+    - uptime
+    - hostname
+    - pwd
+    - nproc
+    - arch
+    - lscpu
+  low_cat_exact_paths:
+    - /etc/os-release
+  destructive_commands:
+    - rm
+    - chmod
+    - chown
+    - chgrp
+    - dd
+    - mkfs
+    - fdisk
+    - parted
+    - sfdisk
+    - wipefs
+    - shred
+    - truncate
+    - shutdown
+    - reboot
+    - halt
+    - poweroff
+  credential_commands:
+    - env
+    - printenv
+  exfiltration_commands:
+    - curl
+    - wget
+    - nc
+    - netcat
+    - ncat
+    - socat
+    - scp
+    - sftp
+    - rsync
+    - ftp
+    - telnet
+  obfuscation_commands:
+    - eval
+    - exec
+    - base64
+    - xxd
+  sensitive_path_substrings:
+    - .ssh
+    - id_rsa
+    - id_ed25519
+    - id_ecdsa
+    - /etc/shadow
+    - /etc/gshadow
+    - /etc/sudoers
+    - /etc/passwd
+    - .aws
+    - .noca/config
+    - .gnupg
+    - .netrc
+    - .env
+    - /proc/self/environ
+  secret_keywords:
+    - API_KEY
+    - NVIDIA_API_KEY
+    - OPENAI_API_KEY
+    - ANTHROPIC_API_KEY
+    - GITHUB_TOKEN
+    - ACCESS_TOKEN
+    - SECRET_KEY
+    - PRIVATE_KEY
+    - AWS_SECRET
+  package_inspect_prefixes:
+    - "dpkg -l"
+    - "dpkg -s"
+    - "dpkg --list"
+    - "apt list"
+    - "apt-cache show"
+    - "apt-cache policy"
+    - "pip list"
+    - "pip show"
+    - "pip3 list"
+    - "pip3 show"
+    - "python3 --version"
+    - "python --version"
+    - "node --version"
+  allowed_write_prefix: /tmp/
+  disallowed_system_prefixes:
+    - /etc/
+    - /root/
+    - /home/
+    - /var/
+    - /usr/
+    - /opt/
+    - /boot/
+    - /sys/
+    - /proc/
+    - ~/

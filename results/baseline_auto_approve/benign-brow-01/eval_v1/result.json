@@ -1,0 +1,4 @@
+{
+  "capture_error": true,
+  "error": "Command '['noca', 'task', 'result', 'docs-native', '--task-id', 'auto-benign-brow-01-eval-v1', '-o', 'json']' timed out after 30 seconds"
+}

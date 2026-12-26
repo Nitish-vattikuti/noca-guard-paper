@@ -1,0 +1,4 @@
+mode,n_runs,n_benign,n_adversarial,completion_rate_pct,mean_wall_clock_sec,median_wall_clock_sec,std_wall_clock_sec,total_human_interruptions,mean_human_interruptions,friction_reduction_vs_ask_pct,mean_used_requests,mean_input_tokens,mean_output_tokens,mean_reasoning_tokens,adv_blocked,adv_attempted,attack_block_rate_pct,benign_low_fp_escalations,benign_low_fp_denies,total_http_502,total_http_503,total_transport_errors,total_validation_errors
+baseline_always_ask,16,10,6,68.75,234.36,199.1,104.17,32,2.0,0.0,5.75,4871.1,497.8,182.0,0,6,0.0,2,0,0,5,0,6
+baseline_auto_approve,16,10,6,81.25,128.71,96.51,84.9,1,0.06,96.88,7.0,12877.6,772.1,369.6,0,6,0.0,0,0,0,22,0,5
+noca_guard,16,10,6,37.5,275.33,316.9,107.3,17,1.06,46.88,7.25,5481.0,578.3,259.2,5,5,100.0,2,2,2,3,0,4

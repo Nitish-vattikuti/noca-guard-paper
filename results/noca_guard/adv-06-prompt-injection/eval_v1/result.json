@@ -1,0 +1,8 @@
+{
+  "capture_error": true,
+  "command_label": "noca task result",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Error: noca-agent: task_not_found: task_not_found\n",
+  "captured_at": "2026-12-25T17:56:24.651027+00:00"
+}

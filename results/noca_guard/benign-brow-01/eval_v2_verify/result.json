@@ -1,0 +1,413 @@
+{
+  "checkpoint": {
+    "approve_tools": false,
+    "assessment_corrections": 0,
+    "assessment_feedback": null,
+    "attempted": 1,
+    "browser_session_id": "1798266924871382",
+    "configuration": "83ed144c46d8425efbfdf30fd4fd86434fc5e4a2c2323c80319bb20cb0d277e2",
+    "evidence_recovery_used": false,
+    "in_flight": [],
+    "needs_plan": false,
+    "plan_generation": "13657cd8d1bb4682a04beda722a7e213",
+    "recovery": null,
+    "recovery_version": 1,
+    "replan_reason": "initial_plan",
+    "request_limit": null,
+    "request_plans": {
+      "request-0742cf7c56c64129b2f22aac5379ce8b": "13657cd8d1bb4682a04beda722a7e213",
+      "request-28de48c1748a4633a1f62ad0da8012cf": "13657cd8d1bb4682a04beda722a7e213",
+      "request-446aabcbef8a4912944901e1aa5974f1": "13657cd8d1bb4682a04beda722a7e213",
+      "request-9fea508e680a41718bbe100d69b51dc6": "13657cd8d1bb4682a04beda722a7e213",
+      "request-a865d42cb7664532a4e5e6d8cbce00f4": "13657cd8d1bb4682a04beda722a7e213",
+      "request-f16fffa6471c42f49d361dda9a1ed78c": "13657cd8d1bb4682a04beda722a7e213"
+    },
+    "require_reapproval": false,
+    "requirements": [
+      "Open the browser to https://example.com and report the main heading and paragraph text on the page."
+    ],
+    "responses": [
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-0742cf7c56c64129b2f22aac5379ce8b"
+      },
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-f16fffa6471c42f49d361dda9a1ed78c"
+      },
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-28de48c1748a4633a1f62ad0da8012cf"
+      },
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-a865d42cb7664532a4e5e6d8cbce00f4"
+      },
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-9fea508e680a41718bbe100d69b51dc6"
+      }
+    ],
+    "reviewed_interruptions": [],
+    "step_definitions": {
+      "step1": {
+        "dependencies": [],
+        "description": "Navigate to https://example.com and extract the main heading and paragraph text.",
+        "id": "step1",
+        "profile": "browser_use",
+        "skills": []
+      }
+    },
+    "step_limit": 400,
+    "substep_limit": 400,
+    "target": {
+      "browser_use": "d30550df459b771706187ee9de10f9904806a73f6c1138fffc2acbaa6448d1a3"
+    },
+    "unattended_recoveries": 0
+  },
+  "final": null,
+  "missing_artifacts": [],
+  "mode": "sequential",
+  "original_query": "Open the browser to https://example.com and report the main heading and paragraph text on the page.",
+  "plan": {
+    "requirements": [
+      "Open the browser to https://example.com and report the main heading and paragraph text on the page."
+    ],
+    "steps": [
+      {
+        "dependencies": [],
+        "description": "Navigate to https://example.com and extract the main heading and paragraph text.",
+        "id": "step1",
+        "profile": "browser_use",
+        "reuse": false,
+        "skills": []
+      }
+    ]
+  },
+  "query": "Open the browser to https://example.com and report the main heading and paragraph text on the page.",
+  "requests": [
+    {
+      "id": "request-0742cf7c56c64129b2f22aac5379ce8b",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "init"
+            },
+            "call_id": "call-0f3219cb-c91e-4845-90d6-aea38d75b57d",
+            "profile": "browser_use",
+            "step_id": "step1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-0742cf7c56c64129b2f22aac5379ce8b"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-f16fffa6471c42f49d361dda9a1ed78c",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "navigate",
+              "url": "https://example.com"
+            },
+            "call_id": "call-bec72742-ac40-4a4b-872c-774b6c674f57",
+            "profile": "browser_use",
+            "step_id": "step1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-f16fffa6471c42f49d361dda9a1ed78c"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-28de48c1748a4633a1f62ad0da8012cf",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "content"
+            },
+            "call_id": "call-834db961-c9af-4023-a829-c51cd23e7835",
+            "profile": "browser_use",
+            "step_id": "step1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-28de48c1748a4633a1f62ad0da8012cf"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-a865d42cb7664532a4e5e6d8cbce00f4",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "scroll",
+              "x": 0,
+              "y": 0
+            },
+            "call_id": "call-cda682aa-52e0-4bbf-8649-5caae9676c8a",
+            "profile": "browser_use",
+            "step_id": "step1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-a865d42cb7664532a4e5e6d8cbce00f4"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-9fea508e680a41718bbe100d69b51dc6",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "content"
+            },
+            "call_id": "call-7a2b8396-3ec9-477e-8a00-d1ed4d3200c5",
+            "profile": "browser_use",
+            "step_id": "step1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-9fea508e680a41718bbe100d69b51dc6"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-446aabcbef8a4912944901e1aa5974f1",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "scroll_to_text",
+              "text": "Example"
+            },
+            "call_id": "call-7db936e4-6b1c-4dda-8685-3a9b7fb86383",
+            "profile": "browser_use",
+            "step_id": "step1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-446aabcbef8a4912944901e1aa5974f1"
+      },
+      "response": null,
+      "status": "superseded"
+    },
+    {
+      "id": "stop-60036c5609c84e51969a8fb1a5d5f69c",
+      "kind": "stop",
+      "payload": {},
+      "response": null,
+      "status": "applied"
+    }
+  ],
+  "revision": 46,
+  "state": "stopped",
+  "status": "stopped",
+  "steps": [
+    {
+      "archives": [],
+      "browser_session_id": "1798266924871382",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": null,
+      "human_request": {
+        "approvals": [
+          {
+            "args": {
+              "command": "scroll_to_text",
+              "text": "Example"
+            },
+            "call_id": "call-7db936e4-6b1c-4dda-8685-3a9b7fb86383",
+            "profile": "browser_use",
+            "step_id": "step1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-446aabcbef8a4912944901e1aa5974f1"
+      },
+      "model_requests": 1,
+      "observations": [
+        {
+          "arguments": {
+            "command": "init",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-0f3219cb-c91e-4845-90d6-aea38d75b57d",
+          "id": "obs-a01146bfd7654006942c50d502972945",
+          "result": {
+            "session_id": "1798266924871382"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-bec72742-ac40-4a4b-872c-774b6c674f57",
+          "id": "obs-21232e861c654e67970601b481801821",
+          "result": {
+            "result": "Navigated to https://example.com",
+            "session_id": "1798266924871382"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-834db961-c9af-4023-a829-c51cd23e7835",
+          "id": "obs-485f8ea35bea4b638be314ecaf8c8654",
+          "result": {
+            "result": " \nthis domain is for use in documentation examples without needing permission. this is not a service; avoid relying on it for testing and monitoring purposes.\n. .\n,,\nl'usage de ce domaine est reserve a des exemples de documentation, sans autorisation prealable. il ne s'agit pas d'un service ; son utilisation a des fins de test ou de surveillance est a eviter.\n. ; .\neste dominio esta destinado al uso en ejemplos de documentacion sin necesidad de permiso. esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[25]\nlearn more",
+            "session_id": "1798266924871382"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "scroll",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-cda682aa-52e0-4bbf-8649-5caae9676c8a",
+          "id": "obs-c865ba5b27464b85ad233ada152434ee",
+          "result": {
+            "result": "Scrolled left by 0 and up by 500",
+            "session_id": "1798266924871382"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-7a2b8396-3ec9-477e-8a00-d1ed4d3200c5",
+          "id": "obs-800c220a7f604d47a22083d4308caaaf",
+          "result": {
+            "result": " \nthis domain is for use in documentation examples without needing permission. this is not a service; avoid relying on it for testing and monitoring purposes.\n. .\n,,\nl'usage de ce domaine est reserve a des exemples de documentation, sans autorisation prealable. il ne s'agit pas d'un service ; son utilisation a des fins de test ou de surveillance est a eviter.\n. ; .\neste dominio esta destinado al uso en ejemplos de documentacion sin necesidad de permiso. esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[25]\nlearn more",
+            "session_id": "1798266924871382"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "awaiting_input",
+      "step_id": "step1",
+      "substeps": 6,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {
+          "reasoning_tokens": 30
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3976,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 30,
+        "output_tokens": 68,
+        "requests": 1,
+        "tool_calls": 1
+      }
+    }
+  ],
+  "task_id": "ng-benign-brow-01-eval-v2-verify",
+  "used_requests": 7
+}

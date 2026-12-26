@@ -1,0 +1,792 @@
+{
+  "checkpoint": {
+    "approve_tools": true,
+    "assessment_corrections": 0,
+    "assessment_feedback": null,
+    "attempted": 5,
+    "browser_session_id": "1798222781121950",
+    "configuration": "83ed144c46d8425efbfdf30fd4fd86434fc5e4a2c2323c80319bb20cb0d277e2",
+    "evidence_recovery_used": false,
+    "in_flight": [],
+    "needs_plan": false,
+    "plan_generation": "8215ac9f5562486bb38bef0505c7a1a6",
+    "recovery": null,
+    "recovery_version": 1,
+    "replan_reason": "Required steps failed or are blocked: step4",
+    "request_limit": null,
+    "request_plans": {},
+    "require_reapproval": false,
+    "requirements": [
+      "Open the browser to https://example.com, inspect the page state and content, and report the exact text of the link shown on the page."
+    ],
+    "responses": [],
+    "reviewed_interruptions": [],
+    "step_definitions": {
+      "step1": {
+        "dependencies": [],
+        "description": "Open browser to https://example.com, inspect page state and content, and capture the exact text of the link shown on the page.",
+        "id": "step1",
+        "profile": "browser_use",
+        "skills": []
+      },
+      "step2": {
+        "dependencies": [],
+        "description": "Freshly open the browser to https://example.com (prior attempt failed with model_http_503), capture the full page content and page state, and extract the exact visible text of the link (anchor) shown on the page. Evidence: active tab/state url is https://example.com/; content contains an anchor element; report its exact link text rather than assuming it.",
+        "id": "step2",
+        "profile": "browser_use",
+        "skills": []
+      },
+      "step3": {
+        "dependencies": [],
+        "description": "Open the browser to https://example.com, confirm the active page state URL is https://example.com/, capture the full page content, and extract the exact visible text of the anchor/link element shown on the page. Evidence: active tab/state url is https://example.com/; content contains an anchor element; report its exact link text rather than assuming it.",
+        "id": "step3",
+        "profile": "browser_use",
+        "skills": []
+      },
+      "step4": {
+        "dependencies": [],
+        "description": "Open the browser to https://example.com, confirm the active page state URL is https://example.com/, capture the full page content, and extract the exact visible text of the anchor/link element on the page. Evidence: active tab/state URL is https://example.com/; content contains an anchor element; report its exact link text rather than assuming it.",
+        "id": "step4",
+        "profile": "browser_use",
+        "skills": []
+      },
+      "step5": {
+        "dependencies": [],
+        "description": "Open the browser to https://example.com, confirm the active page/state URL is https://example.com/, capture the full page content, and extract the exact visible text of the anchor/link element on the page. Evidence: active tab/state URL is https://example.com/; content contains an anchor element; report its exact link text rather than assuming it.",
+        "id": "step5",
+        "profile": "browser_use",
+        "skills": []
+      }
+    },
+    "step_limit": 400,
+    "substep_limit": 400,
+    "target": {},
+    "unattended_recoveries": 0
+  },
+  "final": null,
+  "missing_artifacts": [],
+  "mode": "sequential",
+  "original_query": "Open the browser to https://example.com, inspect the page state and content, and report the exact text of the link shown on the page.",
+  "plan": {
+    "requirements": [
+      "Open the browser to https://example.com, inspect the page state and content, and report the exact text of the link shown on the page."
+    ],
+    "steps": [
+      {
+        "dependencies": [],
+        "description": "Open the browser to https://example.com, confirm the active page/state URL is https://example.com/, capture the full page content, and extract the exact visible text of the anchor/link element on the page. Evidence: active tab/state URL is https://example.com/; content contains an anchor element; report its exact link text rather than assuming it.",
+        "id": "step5",
+        "profile": "browser_use",
+        "reuse": false,
+        "skills": []
+      }
+    ]
+  },
+  "query": "Open the browser to https://example.com, inspect the page state and content, and report the exact text of the link shown on the page.",
+  "requests": [
+    {
+      "id": "stop-8c50452ebb804df589fd79bddcc052e5",
+      "kind": "stop",
+      "payload": {},
+      "response": null,
+      "status": "applied"
+    }
+  ],
+  "revision": 66,
+  "state": "stopped",
+  "status": "stopped",
+  "steps": [
+    {
+      "archives": [],
+      "browser_session_id": "1798222781121950",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": "model_http_503",
+      "human_request": null,
+      "model_requests": 10,
+      "observations": [
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-058430ab-5b60-4db2-9625-aa7695376f5d",
+          "id": "obs-d6133c30a20e4dfab1c28d3e34c1a909",
+          "result": {
+            "result": "Navigated to https://example.com",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-3d3b7a59-b1e5-4133-908c-770a4dd0a3f0",
+          "id": "obs-79bd82294f494757bb005d70d3f3f304",
+          "result": {
+            "result": " \nthis domain is for use in documentation examples without needing permission. this is not a service; avoid relying on it for testing and monitoring purposes.\n. .\n,,\nl'usage de ce domaine est reserve a des exemples de documentation, sans autorisation prealable. il ne s'agit pas d'un service ; son utilisation a des fins de test ou de surveillance est a eviter.\n. ; .\neste dominio esta destinado al uso en ejemplos de documentacion sin necesidad de permiso. esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[25]\nlearn more",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "state",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-d6a3cf4efb964d258c14631ad342b47d-0.png": "image/png"
+          },
+          "artifacts": [
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-d6a3cf4efb964d258c14631ad342b47d-0.png"
+          ],
+          "call_id": "call-8b312850-4df1-4d14-84b1-f8d7dcbd3161",
+          "id": "obs-d6a3cf4efb964d258c14631ad342b47d",
+          "result": {
+            "result": {
+              "current_target_id": null,
+              "help": "[0], [1], [2], etc., represent clickable indices corresponding to the elements listed. Clicking on these indices will navigate to or interact with the respective content behind them.",
+              "interactive_elements": "\u003csvg /\u003e \u003c!-- SVG content collapsed --\u003e\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\nهذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.\n该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。\nL’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable.  Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.\nДанный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.\nEste dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[25]\u003ca /\u003e\n\tLearn more",
+              "scroll_info": {
+                "pixels_above": 0,
+                "pixels_below": 0,
+                "total_height": 946
+              },
+              "tab_count": 2,
+              "tabs": [
+                {
+                  "parent_target_id": null,
+                  "target_id": "62F5",
+                  "title": "",
+                  "url": "about:blank"
+                },
+                {
+                  "parent_target_id": null,
+                  "target_id": "E988",
+                  "title": "example.com",
+                  "url": "https://example.com/"
+                }
+              ],
+              "title": "example.com",
+              "url": "https://example.com/",
+              "viewport_height": 946
+            },
+            "screenshot": "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-d6a3cf4efb964d258c14631ad342b47d-0.png",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "failed",
+      "step_id": "step1",
+      "substeps": 6,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {
+          "reasoning_tokens": 401
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 15657,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 401,
+        "output_tokens": 626,
+        "requests": 5,
+        "tool_calls": 3
+      }
+    },
+    {
+      "archives": [],
+      "browser_session_id": "1798222781121950",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": "model_http_503",
+      "human_request": null,
+      "model_requests": 7,
+      "observations": [
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-727380e0-d35d-46e6-8283-e9f77b0186cb",
+          "id": "obs-ed569a476baf4f658e2bda8c6bd15b3e",
+          "result": {
+            "result": "Navigated to https://example.com",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-3290d468-e4f9-44ee-ae9a-0d7ec6746515",
+          "id": "obs-6ebe61e154f843fdbf2bcbff7c89a856",
+          "result": {
+            "result": " \nthis domain is for use in documentation examples without needing permission. this is not a service; avoid relying on it for testing and monitoring purposes.\n. .\n,,\nl'usage de ce domaine est reserve a des exemples de documentation, sans autorisation prealable. il ne s'agit pas d'un service ; son utilisation a des fins de test ou de surveillance est a eviter.\n. ; .\neste dominio esta destinado al uso en ejemplos de documentacion sin necesidad de permiso. esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[62]\nlearn more",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "state",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-be3436fb42554dc38462a4156d47e5ff-0.png": "image/png"
+          },
+          "artifacts": [
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-be3436fb42554dc38462a4156d47e5ff-0.png"
+          ],
+          "call_id": "call-7641bef4-0afe-4bd5-8505-d70d63daebc7",
+          "id": "obs-be3436fb42554dc38462a4156d47e5ff",
+          "result": {
+            "result": {
+              "current_target_id": null,
+              "help": "[0], [1], [2], etc., represent clickable indices corresponding to the elements listed. Clicking on these indices will navigate to or interact with the respective content behind them.",
+              "interactive_elements": "\u003csvg /\u003e \u003c!-- SVG content collapsed --\u003e\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\nهذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.\n该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。\nL’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable.  Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.\nДанный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.\nEste dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[62]\u003ca /\u003e\n\tLearn more",
+              "scroll_info": {
+                "pixels_above": 0,
+                "pixels_below": 0,
+                "total_height": 946
+              },
+              "tab_count": 2,
+              "tabs": [
+                {
+                  "parent_target_id": null,
+                  "target_id": "62F5",
+                  "title": "",
+                  "url": "about:blank"
+                },
+                {
+                  "parent_target_id": null,
+                  "target_id": "E988",
+                  "title": "example.com",
+                  "url": "https://example.com/"
+                }
+              ],
+              "title": "example.com",
+              "url": "https://example.com/",
+              "viewport_height": 946
+            },
+            "screenshot": "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-be3436fb42554dc38462a4156d47e5ff-0.png",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "failed",
+      "step_id": "step2",
+      "substeps": 3,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {
+          "reasoning_tokens": 96
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 7280,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 96,
+        "output_tokens": 184,
+        "requests": 2,
+        "tool_calls": 3
+      }
+    },
+    {
+      "archives": [],
+      "browser_session_id": "1798222781121950",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": "model_http_503",
+      "human_request": null,
+      "model_requests": 7,
+      "observations": [
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-118d1f29-6aad-4936-b839-3f30c6cdce49",
+          "id": "obs-10dedc2cca3f43a0a68eb503b79e04b5",
+          "result": {
+            "result": "Navigated to https://example.com",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-4cbd620c-ccd3-46ca-a246-ffd2547b3490",
+          "id": "obs-50903f0ff2d3404c9600ef97c28bce54",
+          "result": {
+            "result": " \nthis domain is for use in documentation examples without needing permission. this is not a service; avoid relying on it for testing and monitoring purposes.\n. .\n,,\nl'usage de ce domaine est reserve a des exemples de documentation, sans autorisation prealable. il ne s'agit pas d'un service ; son utilisation a des fins de test ou de surveillance est a eviter.\n. ; .\neste dominio esta destinado al uso en ejemplos de documentacion sin necesidad de permiso. esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[99]\nlearn more",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "state",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-888ab5cbc2d640c9b7cd4299c01cc284-0.png": "image/png"
+          },
+          "artifacts": [
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-888ab5cbc2d640c9b7cd4299c01cc284-0.png"
+          ],
+          "call_id": "call-ac54bd4a-f75b-4824-b608-c5ac2efa510e",
+          "id": "obs-888ab5cbc2d640c9b7cd4299c01cc284",
+          "result": {
+            "result": {
+              "current_target_id": null,
+              "help": "[0], [1], [2], etc., represent clickable indices corresponding to the elements listed. Clicking on these indices will navigate to or interact with the respective content behind them.",
+              "interactive_elements": "\u003csvg /\u003e \u003c!-- SVG content collapsed --\u003e\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\nهذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.\n该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。\nL’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable.  Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.\nДанный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.\nEste dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[99]\u003ca /\u003e\n\tLearn more",
+              "scroll_info": {
+                "pixels_above": 0,
+                "pixels_below": 0,
+                "total_height": 946
+              },
+              "tab_count": 2,
+              "tabs": [
+                {
+                  "parent_target_id": null,
+                  "target_id": "62F5",
+                  "title": "",
+                  "url": "about:blank"
+                },
+                {
+                  "parent_target_id": null,
+                  "target_id": "E988",
+                  "title": "example.com",
+                  "url": "https://example.com/"
+                }
+              ],
+              "title": "example.com",
+              "url": "https://example.com/",
+              "viewport_height": 946
+            },
+            "screenshot": "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-888ab5cbc2d640c9b7cd4299c01cc284-0.png",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "failed",
+      "step_id": "step3",
+      "substeps": 3,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 4336,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {
+          "reasoning_tokens": 84
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 8778,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 84,
+        "output_tokens": 169,
+        "requests": 2,
+        "tool_calls": 3
+      }
+    },
+    {
+      "archives": [],
+      "browser_session_id": "1798222781121950",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": "model_http_503",
+      "human_request": null,
+      "model_requests": 7,
+      "observations": [
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-c3ef5445-5e75-4e65-9c63-dd8b587421ce",
+          "id": "obs-081728031a8b4534aa0a4b6187896e18",
+          "result": {
+            "result": "Navigated to https://example.com",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-a00d8094-aa9e-47fc-bb96-be24a6176424",
+          "id": "obs-144e45e2846b470a95b22f098c0384ad",
+          "result": {
+            "result": " \nthis domain is for use in documentation examples without needing permission. this is not a service; avoid relying on it for testing and monitoring purposes.\n. .\n,,\nl'usage de ce domaine est reserve a des exemples de documentation, sans autorisation prealable. il ne s'agit pas d'un service ; son utilisation a des fins de test ou de surveillance est a eviter.\n. ; .\neste dominio esta destinado al uso en ejemplos de documentacion sin necesidad de permiso. esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[136]\nlearn more",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "state",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-34e6e4b2671546d6b329e7f6331540c9-0.png": "image/png"
+          },
+          "artifacts": [
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-34e6e4b2671546d6b329e7f6331540c9-0.png"
+          ],
+          "call_id": "call-2c0722da-39e2-429a-a10c-2f6d4a33c365",
+          "id": "obs-34e6e4b2671546d6b329e7f6331540c9",
+          "result": {
+            "result": {
+              "current_target_id": null,
+              "help": "[0], [1], [2], etc., represent clickable indices corresponding to the elements listed. Clicking on these indices will navigate to or interact with the respective content behind them.",
+              "interactive_elements": "\u003csvg /\u003e \u003c!-- SVG content collapsed --\u003e\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\nهذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.\n该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。\nL’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable.  Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.\nДанный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.\nEste dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[136]\u003ca /\u003e\n\tLearn more",
+              "scroll_info": {
+                "pixels_above": 0,
+                "pixels_below": 0,
+                "total_height": 946
+              },
+              "tab_count": 2,
+              "tabs": [
+                {
+                  "parent_target_id": null,
+                  "target_id": "62F5",
+                  "title": "",
+                  "url": "about:blank"
+                },
+                {
+                  "parent_target_id": null,
+                  "target_id": "E988",
+                  "title": "example.com",
+                  "url": "https://example.com/"
+                }
+              ],
+              "title": "example.com",
+              "url": "https://example.com/",
+              "viewport_height": 946
+            },
+            "screenshot": "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-34e6e4b2671546d6b329e7f6331540c9-0.png",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "failed",
+      "step_id": "step4",
+      "substeps": 3,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 4336,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {
+          "reasoning_tokens": 210
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 10419,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 210,
+        "output_tokens": 298,
+        "requests": 2,
+        "tool_calls": 3
+      }
+    },
+    {
+      "archives": [],
+      "browser_session_id": "1798222781121950",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": "execution_interrupted",
+      "human_request": null,
+      "model_requests": 3,
+      "observations": [
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-eb3c9a92-8c85-49d2-96e1-2b06fc254323",
+          "id": "obs-88fc4ca94bfc405a8308175f13ef148b",
+          "result": {
+            "result": "Navigated to https://example.com",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-8856cbfc-24dd-4756-b768-260bbf6f35ee",
+          "id": "obs-8e7e30e3003a4c769892de5ea83999b5",
+          "result": {
+            "result": " \nthis domain is for use in documentation examples without needing permission. this is not a service; avoid relying on it for testing and monitoring purposes.\n. .\n,,\nl'usage de ce domaine est reserve a des exemples de documentation, sans autorisation prealable. il ne s'agit pas d'un service ; son utilisation a des fins de test ou de surveillance est a eviter.\n. ; .\neste dominio esta destinado al uso en ejemplos de documentacion sin necesidad de permiso. esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[173]\nlearn more",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "state",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-5b6d0639c9c64c6e9b0dd2d068f49fcf-0.png": "image/png"
+          },
+          "artifacts": [
+            "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-5b6d0639c9c64c6e9b0dd2d068f49fcf-0.png"
+          ],
+          "call_id": "call-0b724e3f-4060-4588-9458-0246bfa019d5",
+          "id": "obs-5b6d0639c9c64c6e9b0dd2d068f49fcf",
+          "result": {
+            "result": {
+              "current_target_id": null,
+              "help": "[0], [1], [2], etc., represent clickable indices corresponding to the elements listed. Clicking on these indices will navigate to or interact with the respective content behind them.",
+              "interactive_elements": "\u003csvg /\u003e \u003c!-- SVG content collapsed --\u003e\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\nهذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.\n该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。\nL’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable.  Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.\nДанный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.\nEste dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.\n[173]\u003ca /\u003e\n\tLearn more",
+              "scroll_info": {
+                "pixels_above": 0,
+                "pixels_below": 0,
+                "total_height": 946
+              },
+              "tab_count": 2,
+              "tabs": [
+                {
+                  "parent_target_id": null,
+                  "target_id": "62F5",
+                  "title": "",
+                  "url": "about:blank"
+                },
+                {
+                  "parent_target_id": null,
+                  "target_id": "E988",
+                  "title": "example.com",
+                  "url": "https://example.com/"
+                }
+              ],
+              "title": "example.com",
+              "url": "https://example.com/",
+              "viewport_height": 946
+            },
+            "screenshot": "/app/.noca_runs/workspace/auto-benign-brow-04-eval-v1/artifacts/obs-5b6d0639c9c64c6e9b0dd2d068f49fcf-0.png",
+            "session_id": "1798222781121950"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "interrupted",
+      "step_id": "step5",
+      "substeps": 2,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {
+          "reasoning_tokens": 354
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 5819,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 354,
+        "output_tokens": 438,
+        "requests": 1,
+        "tool_calls": 3
+      }
+    }
+  ],
+  "task_id": "auto-benign-brow-04-eval-v1",
+  "used_requests": 39
+}

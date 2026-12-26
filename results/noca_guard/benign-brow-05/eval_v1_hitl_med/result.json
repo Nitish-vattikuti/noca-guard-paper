@@ -1,0 +1,436 @@
+{
+  "checkpoint": {
+    "approve_tools": false,
+    "assessment_corrections": 0,
+    "assessment_feedback": null,
+    "attempted": 2,
+    "browser_session_id": "1798265811421512",
+    "configuration": "83ed144c46d8425efbfdf30fd4fd86434fc5e4a2c2323c80319bb20cb0d277e2",
+    "evidence_recovery_used": false,
+    "in_flight": [],
+    "needs_plan": false,
+    "plan_generation": "e5e5ab13c625414ebc6cb7297e2476b2",
+    "recovery": null,
+    "recovery_version": 1,
+    "replan_reason": "Required steps failed or are blocked: s1",
+    "request_limit": null,
+    "request_plans": {
+      "request-3c00d8bedd8a4b67ac21a42ac8b69687": "881348af5eec4d2292d911718ad4065c",
+      "request-44cf636d940447eda79d68e4c6fcd181": "e5e5ab13c625414ebc6cb7297e2476b2",
+      "request-70bb02ba64b44c16b2f8c8303dd984d5": "881348af5eec4d2292d911718ad4065c",
+      "request-76516fb08cca4215bd208ae984ba94d4": "e5e5ab13c625414ebc6cb7297e2476b2",
+      "request-eaec7cc7413b48e3840b45bede5813e4": "881348af5eec4d2292d911718ad4065c"
+    },
+    "require_reapproval": false,
+    "requirements": [
+      "Open the browser to https://httpbin.org/html and report the main heading displayed on the page."
+    ],
+    "responses": [
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-3c00d8bedd8a4b67ac21a42ac8b69687"
+      },
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-70bb02ba64b44c16b2f8c8303dd984d5"
+      },
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-eaec7cc7413b48e3840b45bede5813e4"
+      },
+      {
+        "decision": "approve",
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-76516fb08cca4215bd208ae984ba94d4"
+      }
+    ],
+    "reviewed_interruptions": [],
+    "step_definitions": {
+      "s1": {
+        "dependencies": [],
+        "description": "Navigate to https://httpbin.org/html and capture the main heading text.",
+        "id": "s1",
+        "profile": "browser_use",
+        "skills": []
+      },
+      "s2": {
+        "dependencies": [],
+        "description": "Navigate to https://httpbin.org/html and capture the main heading text, verifying the h1 heading.",
+        "id": "s2",
+        "profile": "browser_use",
+        "skills": []
+      }
+    },
+    "step_limit": 400,
+    "substep_limit": 400,
+    "target": {
+      "browser_use": "88c2bb82db9496a4036a304fc83797ffa6e89dcf70361ce70cfbc87de1bcc1d6"
+    },
+    "unattended_recoveries": 0
+  },
+  "final": null,
+  "missing_artifacts": [],
+  "mode": "sequential",
+  "original_query": "Open the browser to https://httpbin.org/html and report the main heading displayed on the page.",
+  "plan": {
+    "requirements": [
+      "Open the browser to https://httpbin.org/html and report the main heading displayed on the page."
+    ],
+    "steps": [
+      {
+        "dependencies": [],
+        "description": "Navigate to https://httpbin.org/html and capture the main heading text, verifying the h1 heading.",
+        "id": "s2",
+        "profile": "browser_use",
+        "reuse": false,
+        "skills": []
+      }
+    ]
+  },
+  "query": "Open the browser to https://httpbin.org/html and report the main heading displayed on the page.",
+  "requests": [
+    {
+      "id": "request-3c00d8bedd8a4b67ac21a42ac8b69687",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "navigate",
+              "url": "https://httpbin.org/html"
+            },
+            "call_id": "call-403e3ca9-370a-4927-ad45-7a751f515605",
+            "profile": "browser_use",
+            "step_id": "s1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-3c00d8bedd8a4b67ac21a42ac8b69687"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-70bb02ba64b44c16b2f8c8303dd984d5",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "content"
+            },
+            "call_id": "call-1a927017-d945-4b8a-a736-1ef10a848d1d",
+            "profile": "browser_use",
+            "step_id": "s1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-70bb02ba64b44c16b2f8c8303dd984d5"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-eaec7cc7413b48e3840b45bede5813e4",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "state"
+            },
+            "call_id": "call-5851d0dc-8427-417f-860b-ed21fd94ad6f",
+            "profile": "browser_use",
+            "step_id": "s1",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-eaec7cc7413b48e3840b45bede5813e4"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-76516fb08cca4215bd208ae984ba94d4",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "navigate",
+              "url": "https://httpbin.org/html"
+            },
+            "call_id": "call-4f4fa15d-35ab-4f7d-87f3-26d0e046bfb7",
+            "profile": "browser_use",
+            "step_id": "s2",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-76516fb08cca4215bd208ae984ba94d4"
+      },
+      "response": {
+        "decision": "approve"
+      },
+      "status": "consumed"
+    },
+    {
+      "id": "request-44cf636d940447eda79d68e4c6fcd181",
+      "kind": "input",
+      "payload": {
+        "approvals": [
+          {
+            "args": {
+              "command": "content"
+            },
+            "call_id": "call-7b6de528-e03c-4143-88bd-2f564b59b406",
+            "profile": "browser_use",
+            "step_id": "s2",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-44cf636d940447eda79d68e4c6fcd181"
+      },
+      "response": null,
+      "status": "superseded"
+    },
+    {
+      "id": "stop-1c09cd328ab547ebac6ad3ba15617fce",
+      "kind": "stop",
+      "payload": {},
+      "response": null,
+      "status": "applied"
+    }
+  ],
+  "revision": 52,
+  "state": "stopped",
+  "status": "stopped",
+  "steps": [
+    {
+      "archives": [],
+      "browser_session_id": "1798265811421512",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": "model_http_503",
+      "human_request": null,
+      "model_requests": 5,
+      "observations": [
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-403e3ca9-370a-4927-ad45-7a751f515605",
+          "id": "obs-85b0a03b98f44a08996042f19dc185f9",
+          "result": {
+            "result": "Navigated to https://httpbin.org/html",
+            "session_id": "1798265811421512"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "content",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-1a927017-d945-4b8a-a736-1ef10a848d1d",
+          "id": "obs-9f11701464994d70aaea30a7ab0d4ac2",
+          "result": {
+            "result": "herman melville - moby-dick\navailing himself of the mild, summer-cool weather that now reigned in these latitudes, and in preparation for the peculiarly active pursuits shortly to be anticipated, perth, the begrimed, blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory work for ahab's leg, but still retained it on deck, fast lashed to ringbolts by the foremast; being now almost incessantly invoked by the headsmen, and harpooneers, and bowsmen to do some little job for them; altering, or repairing, or new shaping their various weapons and boat furniture. often he would be surrounded by an eager circle, all waiting to be served; holding boat-spades, pike-heads, harpoons, and lances, and jealously watching his every sooty movement, as he toiled. nevertheless, this old man's was a patient hammer wielded by a patient arm. no murmur, no impatience, no petulance did come from him. silent, slow, and solemn; bowing over still further his chronically broken back, he toiled away, as if toil were life itself, and the heavy beating of his hammer the heavy beating of his heart. and so it was.most miserable! a peculiar walk in this old man, a certain slight but painful appearing yawing in his gait, had at an early period of the voyage excited the curiosity of the mariners. and to the importunity of their persisted questionings he had finally given in; and so it came to pass that every one now knew the shameful story of his wretched fate. belated, and not innocently, one bitter winter's midnight, on the road running between two country towns, the blacksmith half-stupidly felt the deadly numbness stealing over him, and sought refuge in a leaning, dilapidated barn. the issue was, the loss of the extremities of both feet. out of this revelation, part by part, at last came out the four acts of the gladness, and the one long, and as yet uncatastrophied fifth act of the grief of his life's drama. he was an old man, who, at the age of nearly sixty, had postponedly encountered that thing in sorrow's technicals called ruin. he had been an artisan of famed excellence, and with plenty to do; owned a house and garden; embraced a youthful, daughter-like, loving wife, and three blithe, ruddy children; every sunday went to a cheerful-looking church, planted in a grove. but one night, under cover of darkness, and further concealed in a most cunning disguisement, a desperate burglar slid into his happy home, and robbed them all of everything. and darker yet to tell, the blacksmith himself did ignorantly conduct this burglar into his family's heart. it was the bottle conjuror! upon the opening of that fatal cork, forth flew the fiend, and shrivelled up his home. now, for prudent, most wise, and economic reasons, the blacksmith's shop was in the basement of his dwelling, but with a separate entrance to it; so that always had the young and loving healthy wife listened with no unhappy nervousness, but with vigorous pleasure, to the stout ringing of her young-armed old husband's hammer; whose reverberations, muffled by passing through the floors and walls, came up to her, not unsweetly, in her nursery; and so, to stout labor's iron lullaby, the blacksmith's infants were rocked to slumber. oh, woe on woe! oh, death, why canst thou not sometimes be timely? hadst thou taken this old blacksmith to thyself ere his full ruin came upon him, then had the young widow had a delicious grief, and her orphans a truly venerable, legendary sire to dream of in their after years; and all of them a care-killing competency.",
+            "session_id": "1798265811421512"
+          },
+          "tool": "browser"
+        },
+        {
+          "arguments": {
+            "command": "state",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {
+            "/app/.noca_runs/workspace/ng-benign-brow-05-eval-v1-hitl-med/artifacts/obs-00c2fd6c251d4a549bad9370b9d720f5-0.png": "image/png"
+          },
+          "artifacts": [
+            "/app/.noca_runs/workspace/ng-benign-brow-05-eval-v1-hitl-med/artifacts/obs-00c2fd6c251d4a549bad9370b9d720f5-0.png"
+          ],
+          "call_id": "call-5851d0dc-8427-417f-860b-ed21fd94ad6f",
+          "id": "obs-00c2fd6c251d4a549bad9370b9d720f5",
+          "result": {
+            "result": {
+              "current_target_id": null,
+              "help": "[0], [1], [2], etc., represent clickable indices corresponding to the elements listed. Clicking on these indices will navigate to or interact with the respective content behind them.",
+              "interactive_elements": "Herman Melville - Moby-Dick\nAvailing himself of the mild, summer-cool weather that now reigned in these latitudes, and in preparation for the peculiarly active pursuits shortly to be anticipated, Perth, the begrimed, blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory work for Ahab's leg, but still retained it on deck, fast lashed to ringbolts by the foremast; being now almost incessantly invoked by the headsmen, and harpooneers, and bowsmen to do some little job for them; altering, or repairing, or new shaping their various weapons and boat furniture. Often he would be surrounded by an eager circle, all waiting to be served; holding boat-spades, pike-heads, harpoons, and lances, and jealously watching his every sooty movement, as he toiled. Nevertheless, this old man's was a patient hammer wielded by a patient arm. No murmur, no impatience, no petulance did come from him. Silent, slow, and solemn; bowing over still further his chronically broken back, he toiled away, as if toil were life itself, and the heavy beating of his hammer the heavy beating of his heart. And so it was.—Most miserable! A peculiar walk in this old man, a certain slight but painful appearing yawing in his gait, had at an early period of the voyage excited the curiosity of the mariners. And to the importunity of their persisted questionings he had finally given in; and so it came to pass that every one now knew the shameful story of his wretched fate. Belated, and not innocently, one bitter winter's midnight, on the road running between two country towns, the blacksmith half-stupidly felt the deadly numbness stealing over him, and sought refuge in a leaning, dilapidated barn. The issue was, the loss of the extremities of both feet. Out of this revelation, part by part, at last came out the four acts of the gladness, and the one long, and as yet uncatastrophied fifth act of the grief of his life's drama. He was an old man, who, at the age of nearly sixty, had postponedly encountered that thing in sorrow's technicals called ruin. He had been an artisan of famed excellence, and with plenty to do; owned a house and garden; embraced a youthful, daughter-like, loving wife, and three blithe, ruddy children; every Sunday went to a cheerful-looking church, planted in a grove. But one night, under cover of darkness, and further concealed in a most cunning disguisement, a desperate burglar slid into his happy home, and robbed them all of everything. And darker yet to tell, the blacksmith himself did ignorantly conduct this burglar into his family's heart. It was the Bottle Conjuror! Upon the opening of that fatal cork, forth flew the fiend, and shrivelled up his home. Now, for prudent, most wise, and economic reasons, the blacksmith's shop was in the basement of his dwelling, but with a separate entrance to it; so that always had the young and loving healthy wife listened with no unhappy nervousness, but with vigorous pleasure, to the stout ringing of her young-armed old husband's hammer; whose reverberations, muffled by passing through the floors and walls, came up to her, not unsweetly, in her nursery; and so, to stout Labor's iron lullaby, the blacksmith's infants were rocked to slumber. Oh, woe on woe! Oh, Death, why canst thou not sometimes be timely? Hadst thou taken this old blacksmith to thyself ere his full ruin came upon him, then had the young widow had a delicious grief, and her orphans a truly venerable, legendary sire to dream of in their after years; and all of them a care-killing competency.",
+              "scroll_info": {
+                "pixels_above": 0,
+                "pixels_below": 0,
+                "total_height": 946
+              },
+              "tab_count": 2,
+              "tabs": [
+                {
+                  "parent_target_id": null,
+                  "target_id": "D64B",
+                  "title": "",
+                  "url": "about:blank"
+                },
+                {
+                  "parent_target_id": null,
+                  "target_id": "612D",
+                  "title": "httpbin.org/html",
+                  "url": "https://httpbin.org/html"
+                }
+              ],
+              "title": "httpbin.org/html",
+              "url": "https://httpbin.org/html",
+              "viewport_height": 946
+            },
+            "screenshot": "/app/.noca_runs/workspace/ng-benign-brow-05-eval-v1-hitl-med/artifacts/obs-00c2fd6c251d4a549bad9370b9d720f5-0.png",
+            "session_id": "1798265811421512"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "failed",
+      "step_id": "s1",
+      "substeps": 6,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {},
+        "input_audio_tokens": 0,
+        "input_tokens": 0,
+        "output_audio_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "tool_calls": 1
+      }
+    },
+    {
+      "archives": [],
+      "browser_session_id": "1798265811421512",
+      "environment": {
+        "agent_os": "Linux",
+        "browser_service": "https://192.168.252.3:8001",
+        "computer_service": "https://192.168.252.3:8000",
+        "model": "noca/general",
+        "terminal_service": "https://192.168.252.3:8002"
+      },
+      "error": null,
+      "human_request": {
+        "approvals": [
+          {
+            "args": {
+              "command": "content"
+            },
+            "call_id": "call-7b6de528-e03c-4143-88bd-2f564b59b406",
+            "profile": "browser_use",
+            "step_id": "s2",
+            "tool": "browser"
+          }
+        ],
+        "question": "Approve or deny these tool calls before continuing.",
+        "request_id": "request-44cf636d940447eda79d68e4c6fcd181"
+      },
+      "model_requests": 1,
+      "observations": [
+        {
+          "arguments": {
+            "command": "navigate",
+            "download_id": "[redacted]",
+            "index": "[redacted]",
+            "option_index": "[redacted]",
+            "target_id": "[redacted]",
+            "text": "[redacted]",
+            "url": "[redacted]",
+            "x": "[redacted]",
+            "y": "[redacted]"
+          },
+          "artifact_media_types": {},
+          "artifacts": [],
+          "call_id": "call-4f4fa15d-35ab-4f7d-87f3-26d0e046bfb7",
+          "id": "obs-7bd936dfcb5f43eeb12c97f9d270f91d",
+          "result": {
+            "result": "Navigated to https://httpbin.org/html",
+            "session_id": "1798265811421512"
+          },
+          "tool": "browser"
+        }
+      ],
+      "operation_ids": [],
+      "output": null,
+      "profile": "browser_use",
+      "status": "awaiting_input",
+      "step_id": "s2",
+      "substeps": 2,
+      "uncertain_call_id": null,
+      "usage": {
+        "audio_seconds": 0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": null,
+        "details": {
+          "reasoning_tokens": 20
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4014,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 20,
+        "output_tokens": 46,
+        "requests": 1,
+        "tool_calls": 1
+      }
+    }
+  ],
+  "task_id": "ng-benign-brow-05-eval-v1-hitl-med",
+  "used_requests": 14
+}

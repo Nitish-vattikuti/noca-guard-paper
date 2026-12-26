@@ -1,0 +1,8 @@
+{
+  "capture_error": true,
+  "command_label": "noca task events --limit 500",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Error: noca-agent: task_not_found: task_not_found\n",
+  "captured_at": "2026-12-25T17:56:29.578784+00:00"
+}
