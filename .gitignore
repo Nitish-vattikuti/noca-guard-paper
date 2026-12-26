@@ -20,7 +20,7 @@ secrets.*
 .DS_Store
 Thumbs.db
 
-# Archives and LaTeX build artifacts (keep finalized PDF inside paper/)
+# Archives and LaTeX build artifacts
 *.zip
 *.aux
 *.bbl
@@ -36,4 +36,3 @@ Thumbs.db
 *.synctex.gz
 *.toc
 *.xdv
-!paper/noca-guard-paper.pdf

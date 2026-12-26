@@ -8,8 +8,7 @@
 
 Deterministic, zero-inference, three-tier adaptive approval gating (`LOW` auto-approve, `MEDIUM` fail-closed escalate, `HIGH` auto-deny) for **NVIDIA NOCA (`v0.0.2`)** sandboxed computer-use agents.
 
-- **Preprint (Zenodo):** [https://doi.org/10.5281/zenodo.25654231](https://doi.org/10.5281/zenodo.25654231) ([record page](https://zenodo.org/records/25654231))
-- **Local PDF (7 pages, IEEEtran):** [`paper/noca-guard-paper.pdf`](paper/noca-guard-paper.pdf)
+- **Paper (7 pages, IEEEtran PDF):** [Read & Download on Zenodo](https://doi.org/10.5281/zenodo.25654231) ([record page](https://zenodo.org/records/25654231))
 - **Author:** Vattikuti Nitish, Department of Computer Science and Engineering, MVGR College of Engineering, Vizianagaram, Andhra Pradesh, India ([ORCID: `0009-0004-0846-9038`](https://orcid.org/0009-0004-0846-9038), `23331A05I7@mvgrce.edu.in`)
 
 ---
@@ -35,7 +34,6 @@ Evaluated across `eval_v1` (3 approval modes × 16 tasks = 48 archived runs on `
 
 | Path | Description |
 | --- | --- |
-| `paper/noca-guard-paper.pdf` | Published 7-page IEEEtran preprint PDF |
 | `guard/` | Declarative policy (`policy.yaml`), frozen `v1` gate (`risk_gate.py`), hardened `v2` gate (`risk_gate_v2.py`), and 24 unit tests |
 | `tasks/` | Standardized benign (`benign_tasks.json`, 10 tasks) and sandbox-contained adversarial (`adversarial_tasks.json`, 6 tasks) suites |
 | `scripts/` | Evaluation harness (`run_eval.py`), log analyzer (`analyze.py`), and exact statistics / replay ablation (`stats_and_ablation.py`) |
